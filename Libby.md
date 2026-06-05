@@ -11,4 +11,5 @@ The library app. Libby is an app built by Overdrive and is used to check out loa
 * Manage books in general
 
 And much more! The download link for this repo is here: [Download Libby](https://github.com/chiefbigrubberduck/Freed-APKs/raw/main/Libby.apk)
+
 Raw Link: https://github.com/chiefbigrubberduck/Freed-APKs/raw/main/Libby.apk
