@@ -5,7 +5,7 @@
 Geometry Dash (Lite) is rythmically based platform jumper. You jump from platform to platform, and progress through increasingly hard levels.
 Geometry Dash (Lite) is available on Google Play, Aurora Store (GPlay frontend), and the Apple app store, and now, Freed APK's ;).
 
-Download Link: [Geometry Dash Lite](https://github.com/chiefbigrubberduck/Freed-APKs/blob/main/Geometry-Dash-Latest.7z)                                 
-Raw Link: https://github.com/chiefbigrubberduck/Freed-APKs/blob/main/Geometry-Dash-Latest.7z
+Download Link (from this repo, always!): [Geometry Dash Lite](https://github.com/chiefbigrubberduck/Freed-APKs/raw/main/Geometry-Dash-Latest.7z)                                 
+Raw Link: https://github.com/chiefbigrubberduck/Freed-APKs/raw/main/Geometry-Dash-Latest.7z
 
 Don't forget to decompress the 7zip archive ;).
