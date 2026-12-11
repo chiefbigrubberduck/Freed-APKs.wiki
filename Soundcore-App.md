@@ -8,5 +8,5 @@ Soundcore can ...
 * Make customized listening profiles
 * Play Soundcore produced soundtracks, e.g. Forest, Thunderstorm, or podcasts
 * Use interactive AI assistant, Anka
-* Controlling mutiple devices
+* Control mutiple devices
 * Program earbud and headphone buttons
